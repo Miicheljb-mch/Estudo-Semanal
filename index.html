@@ -310,6 +310,34 @@ body.kids .sub{color:var(--muted)}
 .kconf{position:fixed;inset:0;pointer-events:none;z-index:60;overflow:hidden}
 .kconf i{position:absolute;top:-12px;width:10px;height:16px;border-radius:2px;animation:kfall 2.2s ease-in forwards}
 @keyframes kfall{to{top:105%;margin-left:var(--dx);opacity:.8}}
+
+/* ===== Espaço Jovens ===== */
+.jbanner{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:22px;background:linear-gradient(125deg,#0F766E,#155E75 60%,#1E3A5F);color:#F3FFFD;border:0;cursor:pointer;width:100%;text-align:left;margin:20px 0 16px;box-shadow:0 6px 0 #0A3F46}
+.jbanner:active{transform:translateY(4px);box-shadow:0 2px 0 #0A3F46}
+.jbanner b{display:block;font:800 19px/1.15 var(--f-ui)}.jbanner div span{font:500 13.5px/1.35 var(--f-ui);opacity:.92}
+.jv-ic{width:56px;height:56px;border-radius:18px;background:#2DD4BF;color:#04211E;display:grid;place-items:center;flex:none}.jv-ic .ic{width:28px;height:28px}
+body.jov{--gold:var(--teal)}
+.jv-top{display:flex;align-items:center;gap:14px;margin:8px 0 16px}.jv-top h2{margin:0}.jv-top p{margin:2px 0 0;font-size:13.5px;color:var(--muted)}
+.jv-les{border-radius:24px;padding:20px;background:linear-gradient(140deg,#0F766E,#134E5E 55%,#14304A);color:#F3FFFD;box-shadow:var(--shadow)}
+.jv-les .k{font:700 11px/1.3 var(--f-ui);letter-spacing:.13em;text-transform:uppercase;color:#8FF5E5}
+.jv-les h3{font-size:29px;line-height:1.08;margin:10px 0 10px;color:#fff}.jv-les p{font-size:15px;line-height:1.55;margin:0;color:#E2F6F3}
+.jv-les .btn{background:#2DD4BF;border-color:#2DD4BF;color:#04211E}.jv-les .btn.o{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+.jv-sun{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.jv-sun button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:16px;padding:13px;text-align:left;font:700 14px/1.25 var(--f-ui);cursor:pointer}
+.jv-sun small,.jv-ck small{display:block;color:var(--muted);font-weight:500;font-size:12.5px;margin-top:3px}
+.jv-sun .on,.jv-cap.on{border-color:var(--teal);background:color-mix(in srgb,var(--teal) 15%,transparent)}
+.jv-inv{display:block;width:100%;text-align:left;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:14px;padding:12px 14px;margin-bottom:8px;font:600 14.5px/1.4 var(--f-ui);cursor:pointer}
+.jv-ck{display:flex;gap:14px;align-items:center;width:100%;border:0;background:none;color:var(--ink);text-align:left;padding:0;cursor:pointer;font:700 15.5px/1.4 var(--f-ui)}
+.jv-ck>span{width:36px;height:36px;border-radius:12px;border:2px solid var(--teal);display:grid;place-items:center;flex:none}.jv-ck.ok>span{background:var(--teal);color:#04211E}
+.jv-tr{border:0;background:none;color:var(--teal);font:600 13.5px var(--f-ui);padding:12px 0 0;cursor:pointer}
+.jv-sq{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.jv-sq button{display:flex;flex-direction:column;align-items:flex-start;text-align:left;padding:15px;min-height:124px;border-radius:20px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;font:700 15.5px/1.25 var(--f-ui)}
+.jv-sq .ti{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:color-mix(in srgb,var(--teal) 16%,transparent);color:var(--teal);margin-bottom:10px}
+.jv-sq small{display:block;font:500 12.5px/1.35 var(--f-ui);color:var(--muted);margin-top:3px}
+.jv-cap{display:flex;align-items:center;gap:13px;width:100%;text-align:left;padding:13px 14px;border:1px solid var(--line);border-radius:16px;background:var(--surface);color:var(--ink);margin-bottom:9px;font:600 15px/1.3 var(--f-ui);cursor:pointer}
+.jv-cap i{font:600 25px/1 "Cormorant Garamond",serif;width:28px;text-align:center;color:var(--teal);flex:none}
+.jv-cap em{margin-left:auto;font:700 11px/1 var(--f-ui);color:#04211E;background:#2DD4BF;border-radius:9px;padding:6px 9px}
+.jv-h{font:700 14px var(--f-ui);margin:18px 0 6px}.jv-ol{padding-left:20px;margin:0}
 </style>
 </head>
 <body>
@@ -356,6 +384,7 @@ body.kids .sub{color:var(--muted)}
     <div id="hero"></div>
     <div id="pills"></div>
     <div id="mesa"></div>
+    <button class="jbanner" data-t="jovens" type="button" aria-label="Abrir o Espaço Jovens"><span class="jv-ic"><svg class="ic" aria-hidden="true"><use href="#i-bolt"/></svg></span><div><b>Espaço Jovens</b><span>Aula de domingo, guia, desafio e quiz</span></div></button>
     <button class="kbanner" data-t="kids" type="button" aria-label="Abrir o Espaço Kids"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="22" cy="22" r="10" fill="#fff6c9" stroke="#2A1E00" stroke-width="3"/><path d="M22 4v4M22 36v4M4 22h4M36 22h4M9 9l3 3M35 9l-3 3" stroke="#2A1E00" stroke-width="3" stroke-linecap="round"/><path d="M8 44h48l-7 12H15z" fill="#fff" stroke="#2A1E00" stroke-width="3" stroke-linejoin="round"/><path d="M32 44V28l14 12" fill="#ffd23f" stroke="#2A1E00" stroke-width="3" stroke-linejoin="round"/></svg><div><b>Espaço Kids</b><span>Histórias, jogos de pintar e figurinhas para as crianças</span></div></button>
     <div class="eyebrow">Explorar</div>
     <nav class="tiles" aria-label="Escolha um quadro">
@@ -399,6 +428,7 @@ body.kids .sub{color:var(--muted)}
     <div id="fbox"></div>
   </section>
   <section id="live" hidden></section>
+  <section id="jovens" hidden></section>
   <section id="kids" hidden></section>
   <section id="profile" hidden><h2>Meu Perfil</h2><div id="pf"></div></section>
 </div>
@@ -482,9 +512,9 @@ function render(){
 }
 
 /* ===== Navegação ===== */
-var SEC=['cards','aula','escr','game','glob','groups','profile','fun','kids','live'];
-function show(t){view=t;clearInterval(ktm);try{if(window.speechSynthesis)speechSynthesis.cancel()}catch(e){}SEC.forEach(function(id){$(id).hidden=(id!==t)});document.body.classList.toggle('kids',t==='kids');try{if(t==='kids')location.hash='#/kids';else if(location.hash==='#/kids')history.replaceState(null,'',location.pathname+location.search)}catch(e){}$('home').hidden=!!t;$('home-btn').hidden=!t;$('weeks').hidden=(t==='glob'||t==='groups'||t==='profile'||t==='fun');if(t!=='live'&&window.liveLeave)liveLeave(true);
-  if(t==='game')gameHome();if(t==='glob')glob();if(t==='groups')groups();if(t==='profile')profile();if(t==='fun')fun();if(t==='kids')kids();if(t==='live'&&window.liveHome)liveHome();window.scrollTo(0,0)}
+var SEC=['cards','aula','escr','game','glob','groups','profile','fun','kids','live','jovens'];
+function show(t){view=t;clearInterval(ktm);try{if(window.speechSynthesis)speechSynthesis.cancel()}catch(e){}SEC.forEach(function(id){$(id).hidden=(id!==t)});document.body.classList.toggle('kids',t==='kids');document.body.classList.toggle('jov',t==='jovens');try{if(t==='kids'||t==='jovens')location.hash='#/'+t;else if(location.hash==='#/kids'||location.hash==='#/jovens')history.replaceState(null,'',location.pathname+location.search)}catch(e){}$('home').hidden=!!t;$('home-btn').hidden=!t;$('weeks').hidden=(t==='glob'||t==='groups'||t==='profile'||t==='fun'||t==='jovens');if(t!=='live'&&window.liveLeave)liveLeave(true);
+  if(t==='game')gameHome();if(t==='glob')glob();if(t==='groups')groups();if(t==='profile')profile();if(t==='fun')fun();if(t==='kids')kids();if(t==='live'&&window.liveHome)liveHome();if(t==='jovens'&&typeof window.jovens==='function')window.jovens();window.scrollTo(0,0)}
 function bindNav(r){r.querySelectorAll('[data-t]').forEach(function(b){b.onclick=function(){show(b.dataset.t)}})}
 bindNav(document);
 $('home-btn').onclick=function(){show(null)};
@@ -646,7 +676,7 @@ $('enter').onclick=async function(){
   else{var i=await SB.from('users').insert({nickname:n,pin:p}).select('id,nickname').single();if(i.error){er.textContent='Erro: '+i.error.message;return}me=i.data}
   ls('es-me',JSON.stringify(me));start()
 };
-async function start(){$('login').hidden=true;$('app').hidden=false;$('pbtn').hidden=false;$('kbtn').hidden=false;$('sub').textContent='Carregando…';await loadWeeks();render();show(location.hash==='#/kids'?'kids':null)}
+async function start(){$('login').hidden=true;$('app').hidden=false;$('pbtn').hidden=false;$('kbtn').hidden=false;$('sub').textContent='Carregando…';await loadWeeks();render();show(location.hash==='#/kids'?'kids':location.hash==='#/jovens'?'jovens':null)}
 try{me=JSON.parse(ls('es-me')||'null')}catch(e){me=null}
 if(me&&me.id)start();else{$('login').hidden=false;$('sub').textContent='Entre para começar'}
 
@@ -1028,6 +1058,6 @@ instBox();
 if('serviceWorker' in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});
 
 </script>
-<script src="js/live.js" defer></script><script src="js/kids.js" defer></script>
+<script src="js/live.js" defer></script><script src="js/kids.js" defer></script><script src="js/jovens.js" defer></script>
 </body>
 </html>
